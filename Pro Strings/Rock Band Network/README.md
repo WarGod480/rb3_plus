@@ -13,8 +13,12 @@
 | Half Crazy | Jukebox the Ghost | G: E Standard<br>B: E Standard | same as in-game | 5005762 |
 | Schizophrenia | Jukebox the Ghost | G: E Standard<br>B: E Standard | same as in-game | 5006114 |
 | Act of War | Lich King | G: E Standard<br>B: E Standard | same as in-game | 5007213 |
+| Positive Force | Magnus 'SoulEye' Pålsson | G: E Standard<br>B: E Standard | G: same as in-game<br>B: Ab Standard | 5006273 |
+| Pressure Cooker | Magnus 'SoulEye' Pålsson | G: E Standard<br>B: E Standard | G: F Standard<br>B: Eb Standard | 5006112 |
 | Homosuperior | The Main Drag | G: E Standard<br>B: E Standard | same as in-game | 5001416 |
 | One Bad Man | Midnight Riders | G: E Standard<br>B: E Standard | same as in-game | 5001181 |
 | BEER!! | Psychostick | G: Drop D<br>B: Drop D | G: Drop C#<br>B: Drop C# | 5008844 |
 | Robots | Sweethammer | G: E Standard<br>B: Drop D | same as in-game | 5010553 |
+| Curse of the Werewolf | Timeless Miracle | G: E Standard<br>B: E Standard | same as in-game | 5005974| 
+| Curse of the Werewolf (2x Bass Pedal) | Timeless Miracle | G: E Standard<br>B: E Standard | same as in-game | 5005973 |
 | I Can Swing My Sword (ft. Terabrite) | Toby Turner | G: E Standard<br>B: E Standard | same as in-game | 5010829 |
